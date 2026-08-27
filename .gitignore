@@ -1,0 +1,6 @@
+.venv/
+*.pyc
+node_modules/
+frontend/dist/
+.env
+.vscode/
